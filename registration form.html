@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="peter">
+    <meta name="description" content="login page">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="html_logo.png" type="png/image">
+    <style>
+        body {
+            background-color: black;
+            color: whitesmoke;
+        }
+    </style>
+    <title>Login page</title>
+</head>
+<body>
+    <h1 class="page_title">Login page</h1>
+    <label for="name">Enter user name</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+    <label for="email">Enter your email</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+    <label for="dob">Enter your date of birth</label>
+    <input type="date" id="dob" name="dob" required>
+    <br><br>
+    <label for="phone">Enter your phone number</label>
+    <input type="tel" id="tel" name="tel">
+    <p>Gender</p>
+    <input type="radio" id="male" name="Gender" value="male">
+    <label for="male">Male</label>
+    <br><br>
+    <input type="radio" id="female" name="Gender" value="female">
+    <label for="female">Female</label>
+    <p>Martial status</p>
+    <input type="radio" id="single" name="martial_status">
+    <label for="single">Single</label>
+    <br><br>
+    <input type="radio" id="married" name="martial_status">
+    <label for="married">Married</label>
+    <p>Hobbies</p>
+    <input type="checkbox" id="playing" name="hobbies">
+    <label for="playing">Playing</label>
+    <br><br>
+    <input type="checkbox" id="reading" name="hobbies">
+    <label for="reading">Reading</label>
+    <p>Upload your letter</p>
+    <label for="file">Upload</label><br>
+    <input type="file" id="file" name="file" accept=".pdf" required>
+    <br><br>
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" pattern="(?=.*[a-z])(?=.*[A-Z](?=.*[&amp;%#@]).{8})" title="password should contain atleast eight characters small and upper alphabet and symbol" required>
+    <button type="submit">submit</button>
+</body>
+</html>
